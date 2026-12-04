@@ -265,6 +265,25 @@ export default function CostPage() {
         </Container>
       </section>
 
+      {/* ---------------- Related cost guides (4 Dec 2026: links the room-cost post,
+           which Google dropped to "Crawled, not indexed" on 3 Dec) ---------------- */}
+      <section aria-labelledby="guides-title" className="py-section-sm">
+        <Container className="grid gap-4">
+          <h2 id="guides-title" className="text-h3">More painting cost guides</h2>
+          <ul className="grid gap-2 text-graphite">
+            <li>
+              <Link className="tlink" href="/blog/cost-to-paint-a-room">How much it costs to paint a room</Link>, from a 10x10 bedroom to a 16x16 living room
+            </li>
+            <li>
+              <Link className="tlink" href="/blog/cost-to-paint-2000-sq-ft-house-exterior">What it costs to paint a 2,000 sq ft house exterior</Link>
+            </li>
+            <li>
+              <Link className="tlink" href="/blog/how-often-to-repaint-a-house">How often to repaint a house</Link>
+            </li>
+          </ul>
+        </Container>
+      </section>
+
       <FaqList faqs={faqs} title="Painting cost questions" />
 
       {/* ---------------- Quote ---------------- */}
