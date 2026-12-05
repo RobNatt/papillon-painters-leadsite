@@ -7,7 +7,7 @@ import { blogPath, postPath, posts, type Post } from "@/content/posts";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: `House Painting Guides for Papillion & Omaha | ${site.name}` },
+  title: { absolute: `Painting Guides for Papillion & Omaha | ${site.name}` },
   description:
     "Plain answers on house painting costs, timing and choosing a painter in Papillion and Omaha, NE, plus guides for painting-company owners.",
   alternates: { canonical: blogPath },

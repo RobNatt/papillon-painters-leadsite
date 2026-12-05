@@ -17,7 +17,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const post = getPost(slug);
   if (!post) return {};
   return {
-    title: { absolute: `${post.title} | ${site.name}` },
+    // Keep the brand suffix only when the whole title fits Google's ~60-character display.
+    title: { absolute: post.title.length + 3 + site.name.length <= 60 ? `${post.title} | ${site.name}` : post.title },
     description: post.excerpt,
     alternates: { canonical: postPath(post.slug) },
     openGraph: { type: "article", title: post.title, description: post.excerpt, url: postPath(post.slug) },
