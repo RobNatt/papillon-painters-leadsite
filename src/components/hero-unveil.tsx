@@ -45,11 +45,12 @@ export function HeroUnveil() {
                   {site.city}, {site.stateCode} · {site.zips.join(" · ")}
                 </p>
                 <HeroHeadline
-                  lines={["Painters in", "Papillion, NE,", "one request", "away."]}
+                  lines={["House painters", "in Papillion, NE,", "one request", "away."]}
                   className="text-display wdth-112"
                 />
                 <p className="hero-fade max-w-[38ch] text-lead text-white/85" style={{ "--i": 3 } as React.CSSProperties} data-unveil-fade>
-                  Tell us about the job once. One independent Papillion painter contacts you with a free on-site quote.
+                  Need a house painter in Papillion, Nebraska? Tell us about your interior or exterior painting job once.
+                  One independent local painter contacts you with a free on-site quote.
                 </p>
                 <ul className="hero-fade grid gap-2 text-small text-white/80 sm:grid-cols-3" style={{ "--i": 4 } as React.CSSProperties} data-unveil-fade>
                   <li className="border-t border-white/25 pt-3">Free for homeowners</li>

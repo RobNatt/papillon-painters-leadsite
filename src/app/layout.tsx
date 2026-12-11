@@ -27,7 +27,7 @@ const plexMono = IBM_Plex_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Painters in Papillion, NE | Free Referral, Not a Contractor",
+    default: "House Painters in Papillion, NE | Free Painter Referral",
     template: "%s | Papillion Painters",
   },
   description:

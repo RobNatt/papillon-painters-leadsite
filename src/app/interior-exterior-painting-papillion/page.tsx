@@ -16,9 +16,9 @@ import { nav, site } from "@/lib/site";
 const path = nav.cost.href;
 
 export const metadata: Metadata = {
-  title: { absolute: "Exterior Painting Cost in Papillion & Omaha, NE | Interior Too" },
+  title: { absolute: "Interior & Exterior Painting Cost in Papillion, NE" },
   description:
-    "Exterior and interior house painting cost in Papillion and Omaha, NE: published price ranges, what moves the price, and a free estimate and color tool.",
+    "How much does interior painting cost in Papillion, NE? About $2 to $6 per sq ft, and most rooms run $400 to $1,600. Exterior prices, cost drivers and a free estimate.",
   alternates: { canonical: path },
 };
 
@@ -42,12 +42,24 @@ const AXIS_MAX = 5000;
 
 const faqs: Faq[] = [
   {
+    q: "How much does interior painting cost in Papillion, NE?",
+    a: "Interior painting usually costs about $2 to $6 per square foot (Angi). Most single rooms cost $400 to $1,600, and a 12x12 room runs about $290 to $870. These are national figures. We don't have Papillion-only price data, so a local painter's on-site quote is the real price.",
+  },
+  {
+    q: "Is painting walls only cheaper than walls, trim and ceilings?",
+    a: "Yes. Angi lists a national average of about $2.75 per square foot for walls alone, and about $4.70 when trim and ceilings are included. Ask each painter to show walls, ceilings, trim and doors as separate lines so you can choose.",
+  },
+  {
+    q: "Is Papillion Painters a painting company?",
+    a: "No. Papillion Painters is a free referral service for homeowners in Papillion, Nebraska and nearby Sarpy County. We pass your request to one independent local painter, who quotes and does the work. The site is run by N-Tech Digital Solutions.",
+  },
+  {
     q: "How much does exterior painting cost?",
     a: "A typical professional exterior paint job costs about $1,800 to $4,500 nationally. The average is about $3,177 (Angi data reported by NerdWallet). By painted surface, HomeWyse estimates about $2.20 to $4.37 per square foot. Two stories, wood siding and heavy scraping push it up.",
   },
   {
     q: "How much does it cost to paint a room?",
-    a: "Interior painting typically runs $2 to $6 per square foot (Angi). Labor is often $20 to $50 an hour. A medium bedroom with walls, ceiling and trim usually lands in the mid hundreds. Our estimator gives a range for your rooms.",
+    a: "Angi puts the national average at about $1,100 per room, and most homeowners pay $400 to $1,600. Labor is often $20 to $50 an hour. Ceilings, trim, wall repairs and a dark-to-light color change push the price up. Our estimator gives a range for your rooms.",
   },
   {
     q: "Why do painting quotes vary so much?",
@@ -65,7 +77,7 @@ const faqs: Faq[] = [
 
 const articleLd = buildArticleLd({
   path,
-  headline: "Exterior painting cost in Papillion and Omaha, NE, plus interior prices",
+  headline: "How much does interior painting cost in Papillion, NE? Interior and exterior prices",
   description: metadata.description as string,
   about: ["Exterior painting cost", "Interior painting cost", "Papillion, Nebraska"],
   citation: costSources.map((s) => s.url),
@@ -87,19 +99,25 @@ export default function CostPage() {
                 {new Intl.DateTimeFormat("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" }).format(new Date(pageDates[path].updated))}
               </time>
             </p>
-            <HeroHeadline lines={["Exterior painting", "cost in Papillion", "& Omaha, NE, and", "interior too."]} className="text-h1 wdth-112" />
+            <HeroHeadline lines={["Interior & exterior", "painting cost in", "Papillion, NE."]} className="text-h1 wdth-112" />
             <p className="hero-fade max-w-[44ch] text-lead text-graphite" style={{ "--i": 3 } as React.CSSProperties}>
-              Published price ranges and what moves them. Plus a free tool that tries colors on your room and emails you
-              an estimate.
+              What house painters in Papillion, Nebraska and the Omaha area charge, from one room to a whole house.
+              Published prices, what moves them, and a free tool that tries colors on your room and emails you an
+              estimate.
             </p>
             {/* Short answer first: what searchers and AI answers need. */}
             <div className="hero-fade grid gap-3 border-l-4 border-tape bg-chalk p-6" style={{ "--i": 4 } as React.CSSProperties}>
               <p className="label text-graphite">Short answer</p>
+              <h2 id="answer-title" className="text-h3 wdth-104">How much does interior painting cost in Papillion, NE?</h2>
               <p>
-                A typical exterior repaint costs about <strong>$1,800 to $4,500</strong>. The average is about $3,177.
-                <Cite id="nerdwallet" n={1} /> Interior painting runs about <strong>$2 to $6 per square foot</strong>.
-                <Cite id="angi-interior" n={2} /> A whole-house interior averages about $2,020.<Cite id="nerdwallet" n={1} />{" "}
-                These are national figures. A Papillion painter&rsquo;s on-site quote is the real number.
+                Interior painting usually costs about <strong>$2 to $6 per square foot</strong>.
+                <Cite id="angi-interior" n={2} /> Most single rooms cost <strong>$400 to $1,600</strong>, and a 12x12 room
+                runs about $290 to $870.<Cite id="angi-room" n={3} /> These are national figures. We don&rsquo;t have
+                Papillion-only price data, so a local painter&rsquo;s on-site quote is the real price.
+              </p>
+              <p>
+                For outside work, a typical exterior repaint costs about <strong>$1,800 to $4,500</strong>, with an average
+                of about $3,177.<Cite id="nerdwallet" n={1} />
               </p>
             </div>
             <div className="hero-fade flex flex-wrap gap-4" style={{ "--i": 5 } as React.CSSProperties}>
@@ -212,6 +230,29 @@ export default function CostPage() {
               <span aria-hidden="true" className="text-vertical absolute bottom-6 right-4 text-[clamp(3rem,6vw,5rem)] font-semibold leading-[0.9] text-white/20 wdth-72">Interior</span>
             </article>
           </div>
+        </Container>
+      </section>
+
+      {/* ---------------- Local specifics (11 Dec 2026) ---------------- */}
+      <section aria-labelledby="local-title" className="pb-section">
+        <Container className="grid gap-12 lg:grid-cols-12">
+          <div className="lg:col-span-5">
+            <SectionHead eyebrow="Painting in Papillion, Nebraska" id="local-title" title="Interior painting in Papillion: what to know first" />
+          </div>
+          <ul className="grid gap-0 border-t border-line lg:col-span-6 lg:col-start-7" data-reveal-group>
+            {[
+              ["Where this applies", `Homes in ${site.city}, ${site.state} (ZIP ${site.zips.join(" and ")}) and nearby ${site.county}, in the Omaha metro.`],
+              ["Winter is fine for inside work", "Exterior paint needs about 50°F and dry weather, so outside jobs run late spring to early fall. Interior painting can be booked in fall and winter, which Angi notes are slower months for painters. That can help you get a lower rate."],
+              ["Homes built before 1978", "They may have lead-based paint. The painter must be EPA Lead-Safe certified and follow lead-safe practices. Ask to see the certification."],
+              ["Check the painter", "Nebraska contractors must register with the Department of Labor, and you can look them up on its website. Ask for proof of liability insurance."],
+              ["Get it in writing", "A written estimate should list each room and surface, the prep, the paint product and the number of coats."],
+            ].map(([t, b]) => (
+              <li key={t} className="grid gap-1 border-b border-line py-5" data-reveal>
+                <strong>{t}</strong>
+                <span className="text-graphite">{b}</span>
+              </li>
+            ))}
+          </ul>
         </Container>
       </section>
 

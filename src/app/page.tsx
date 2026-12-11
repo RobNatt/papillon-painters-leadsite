@@ -14,9 +14,9 @@ import { images } from "@/content/images";
 import { nav, services, site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Painters in Papillion, NE | Free Referral, Not a Contractor" },
+  title: { absolute: "House Painters in Papillion, NE | Free Painter Referral" },
   description:
-    "Free referral service, not a contractor. Describe your interior or exterior job once and one independent painter in Papillion, NE contacts you with a quote.",
+    "Looking for a house painter near you in Papillion, NE? Describe your interior or exterior painting job once and one independent local painter calls with a free quote.",
   alternates: { canonical: "/" },
 };
 
@@ -62,7 +62,8 @@ const serviceLd = {
   audience: { "@type": "Audience", audienceType: "Homeowners" },
   areaServed: {
     "@type": "City",
-    name: "Papillion",
+    name: "Papillion, Nebraska",
+    sameAs: "https://en.wikipedia.org/wiki/Papillion,_Nebraska",
     containedInPlace: { "@type": "AdministrativeArea", name: "Sarpy County, Nebraska" },
   },
   description:
@@ -208,7 +209,8 @@ export default function Home() {
           </div>
           <p className="max-w-measure text-graphite" data-reveal>
             Wondering what your job costs?{" "}
-            <Link className="tlink text-ink" href={nav.cost.href}>Read the painting cost guide</Link>.
+            <Link className="tlink text-ink" href={nav.cost.href}>See how much interior painting costs in Papillion, NE</Link>,
+            plus exterior prices.
           </p>
         </Container>
       </section>

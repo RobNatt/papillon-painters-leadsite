@@ -10,12 +10,12 @@ import { launchDate, rankingLog } from "@/content/ranking-log";
 import { nav, site } from "@/lib/site";
 
 const path = nav.painterLeads.href;
-const QUERY = "how to get painting leads";
+const QUERY = "painting leads";
 
 export const metadata: Metadata = {
-  title: { absolute: "How to Get Painting Leads: The Best Free and Paid Strategies" },
+  title: { absolute: "Painting Leads: Free, Cheap and Pay-Per-Lead Options" },
   description:
-    "How to get painting leads, free and paid: Angi, Thumbtack, Google ads, agencies and SEO compared. What each costs, whether leads are shared, what you own.",
+    "Painting leads compared: free leads, cheap leads and pay-per-lead services for painters. What Angi, Thumbtack and Google cost per lead, and which leads are shared.",
   alternates: { canonical: path },
 };
 
@@ -54,7 +54,7 @@ const faqs: Faq[] = [
 
 const articleLd = buildArticleLd({
   path,
-  headline: "How to get painting leads: the best free and paid strategies",
+  headline: "Painting leads: free, cheap and pay-per-lead options for painters, compared",
   description: metadata.description as string,
 });
 
@@ -81,14 +81,14 @@ export default function PaintingLeadsPage() {
             </p>
           </div>
           <h1 id="hero-title" className="max-w-[18ch] text-h1 wdth-112">
-            <span className="hero-line" style={{ "--i": 1 } as React.CSSProperties}><span>How to get painting leads:</span></span>{" "}
-            <span className="hero-line" style={{ "--i": 2 } as React.CSSProperties}><span>the best free and</span></span>{" "}
-            <span className="hero-line" style={{ "--i": 3 } as React.CSSProperties}><span>paid strategies</span></span>
+            <span className="hero-line" style={{ "--i": 1 } as React.CSSProperties}><span>Painting leads:</span></span>{" "}
+            <span className="hero-line" style={{ "--i": 2 } as React.CSSProperties}><span>free, cheap and</span></span>{" "}
+            <span className="hero-line" style={{ "--i": 3 } as React.CSSProperties}><span>pay-per-lead</span></span>
           </h1>
           <div className="grid gap-8 lg:grid-cols-12">
             <p className="hero-fade max-w-[46ch] text-lead text-graphite lg:col-span-7" style={{ "--i": 4 } as React.CSSProperties}>
-              Angi, HomeAdvisor, Thumbtack, Google ads, agencies, SEO and AEO. Compared on how you pay, whether leads are
-              shared, and what you keep when you stop.
+              Lead generation for painters, side by side. Angi, HomeAdvisor, Thumbtack, Google ads, agencies, SEO and
+              AEO, compared on cost per lead, whether leads are shared, and what you keep when you stop paying.
             </p>
             <div className="hero-fade grid content-start gap-4 lg:col-span-4 lg:col-start-9" style={{ "--i": 5 } as React.CSSProperties}>
               <p className="text-small text-graphite">
@@ -109,9 +109,11 @@ export default function PaintingLeadsPage() {
           <div className="grid gap-4 border-l-4 border-tape bg-chalk p-6 sm:p-8" data-reveal>
             <h2 id="tldr-title" className="label text-graphite">Short answer</h2>
             <p className="max-w-[62ch] text-lead">
-              Marketplaces and Google ads buy leads <em>now</em>. You usually pay per lead, and leads are often shared.
+              Painters get leads two ways. Marketplaces and Google ads buy leads <em>now</em>. You usually pay per lead,
+              and leads are often shared.
               Your own website, profile and reviews take longer. But they cost nothing per lead, aren&rsquo;t shared, and
-              keep working. Most healthy companies run one paid channel while they build the owned ones.
+              keep working. Those are your free painting leads. Most healthy companies run one paid channel while they
+              build the owned ones.
             </p>
           </div>
         </Container>
@@ -164,6 +166,7 @@ export default function PaintingLeadsPage() {
               {rows.map((r) => (
                 <a key={r.anchor} className="tlink justify-self-start text-graphite hover:text-ink" href={`#${r.anchor}`}>{r.channel}</a>
               ))}
+              <a className="tlink justify-self-start text-graphite hover:text-ink" href="#pay-per-lead">Buying pay-per-lead leads</a>
               <a className="tlink justify-self-start text-graphite hover:text-ink" href="#choose">Which to choose</a>
               <a className="tlink justify-self-start text-graphite hover:text-ink" href="#found">How this site got found</a>
             </nav>
@@ -241,6 +244,23 @@ export default function PaintingLeadsPage() {
               <li>Earn real reviews and mentions; assistants weigh what other people say about you.</li>
             </ul>
 
+            <h2 id="pay-per-lead" className="scroll-mt-24">Before you buy pay-per-lead painting leads</h2>
+            <p>
+              Cheap painting leads are only cheap if they turn into jobs. Before you sign up with any lead service, get
+              written answers to these:
+            </p>
+            <ul>
+              <li>Is each lead sent only to me, or to several painters at once?</li>
+              <li>What exactly does one lead cost in my ZIP codes and job types?</li>
+              <li>Can I get credit for a wrong number or a job outside my area?</li>
+              <li>Can I pause or set a weekly budget, and is there a contract?</li>
+              <li>Will I see the homeowner&rsquo;s details right away, so I can call first?</li>
+            </ul>
+            <p>
+              Then track it. Divide what you spent by the jobs you actually won. That cost per job, not the cost per
+              lead, is the number to compare against free leads from your own website and Google profile.
+            </p>
+
             <h2 id="choose" className="scroll-mt-24">Which should you choose?</h2>
             <ul>
               <li><strong>New company, empty calendar:</strong> one paid channel (Local Services Ads or Thumbtack) for cash flow. Start the website and profile on day one.</li>
@@ -273,7 +293,7 @@ export default function PaintingLeadsPage() {
                 <span data-reveal="draw-y" className="absolute inset-0 bg-tape" />
               </span>
               {[
-                ["Mapped the searches", "One target search per page: “painters papillion ne”, “exterior painting cost papillion ne”, “websites for painting companies” and this one."],
+                ["Mapped the searches", "One target search per page: “painters papillion ne”, “exterior painting cost papillion ne”, “websites for painting companies” and “painting leads”."],
                 ["Answered them properly", "Each page opens with a direct answer. It cites its numbers and links to the others."],
                 ["Built it to be read", "Real text in the HTML, fast on a phone, and structured data on every page."],
                 ["Stayed honest", "No fake reviews. No invented address. A plain statement that it's a referral service."],

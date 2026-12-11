@@ -61,7 +61,11 @@ export function SiteFooter() {
         </nav>
       </div>
       <div className="mx-auto flex max-w-site flex-wrap justify-between gap-4 border-t border-line px-gutter py-6 text-small text-graphite">
-        <p>{site.domain} · Serving {site.city}, {site.stateCode} and nearby Sarpy County</p>
+        <p>
+          {site.name} · {site.domain} · Serving {site.city}, {site.state} ({site.zips.join(" and ")}) and nearby{" "}
+          {site.county}, in the Omaha metro ·{" "}
+          <a className="tlink" href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>
+        </p>
         <p>Not a painting contractor. No work is performed by this site.</p>
       </div>
     </footer>

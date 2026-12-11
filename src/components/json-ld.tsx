@@ -16,6 +16,18 @@ export const orgId = `${site.url}/#organization`;
  * Organization, not LocalBusiness: we have no storefront address and we don't
  * perform the work. The description says plainly that this is a referral service.
  */
+/** Papillion, Nebraska, with its Wikipedia and Wikidata IDs so answer engines can't mistake the place. */
+const papillionNe = {
+  "@type": "City",
+  name: "Papillion, Nebraska",
+  sameAs: ["https://en.wikipedia.org/wiki/Papillion,_Nebraska", "https://www.wikidata.org/wiki/Q960468"],
+  containedInPlace: {
+    "@type": "AdministrativeArea",
+    name: "Sarpy County, Nebraska",
+    containedInPlace: { "@type": "State", name: "Nebraska", containedInPlace: { "@type": "Country", name: "United States" } },
+  },
+};
+
 export const organizationLd = {
   "@context": "https://schema.org",
   "@type": "Organization",
@@ -23,7 +35,9 @@ export const organizationLd = {
   name: site.name,
   url: site.url,
   description:
-    "A referral service that connects homeowners in Papillion, Nebraska with independent local painters. Papillion Painters is not a painting company and does not perform painting work. It is run by N-Tech Digital Solutions.",
+    "A referral service that connects homeowners in Papillion, Nebraska (Sarpy County, in the Omaha metro) with independent local painters. Papillion Painters is not a painting company and does not perform painting work. It is run by N-Tech Digital Solutions.",
+  disambiguatingDescription:
+    "Papillion Painters (papillionpainters.com) serves Papillion, Nebraska, United States, ZIP codes 68046 and 68133, and nearby Sarpy County. It is a painter referral website, not a painting contractor.",
   logo: `${site.url}/icon`,
   email: site.contactEmail,
   parentOrganization: {
@@ -32,14 +46,14 @@ export const organizationLd = {
     url: site.operator.url,
   },
   areaServed: [
-    {
-      "@type": "City",
-      name: "Papillion",
-      containedInPlace: { "@type": "AdministrativeArea", name: "Sarpy County, Nebraska" },
-    },
+    papillionNe,
     { "@type": "AdministrativeArea", name: "Sarpy County, Nebraska" },
+    ...site.zips.map((zip) => ({
+      "@type": "Place",
+      address: { "@type": "PostalAddress", postalCode: zip, addressLocality: site.city, addressRegion: site.stateCode, addressCountry: "US" },
+    })),
   ],
-  knowsAbout: ["Painting contractor referrals", "Painting costs in Nebraska", "Local SEO for painting companies"],
+  knowsAbout: ["Painting contractor referrals", "Painting costs in Papillion, Nebraska", "Local SEO for painting companies"],
 };
 
 export const websiteLd = {

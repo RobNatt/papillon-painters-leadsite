@@ -7,10 +7,10 @@ import { postPath, posts } from "@/content/posts";
  * changes (for example after adding a ranking-log row).
  */
 export const pageDates: Record<string, { published: string; updated: string }> = {
-  "/": { published: "2026-11-05", updated: "2026-11-09" },
-  "/interior-exterior-painting-papillion": { published: "2026-11-05", updated: "2026-11-09" },
+  "/": { published: "2026-11-05", updated: "2026-12-11" },
+  "/interior-exterior-painting-papillion": { published: "2026-11-05", updated: "2026-12-11" },
   "/websites-for-painting-companies": { published: "2026-11-05", updated: "2026-11-09" },
-  "/how-to-get-painting-leads": { published: "2026-11-05", updated: "2026-11-09" },
+  "/how-to-get-painting-leads": { published: "2026-11-05", updated: "2026-12-11" },
   "/privacy": { published: "2026-11-05", updated: "2026-11-09" },
   "/blog": { published: "2026-11-14", updated: "2026-11-14" },
   // Each post's dates come from src/content/posts.ts.
